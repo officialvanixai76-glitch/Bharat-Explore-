@@ -1,0 +1,6 @@
+{
+  "name": "Tiranga India Explorer",
+  "description": "An interactive exploration of India states UTs districts RTO registries Swadeshi trivia queries and an advanced local Gemini AI guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

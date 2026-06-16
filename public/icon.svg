@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bgGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0a122c" />
+      <stop offset="100%" stop-color="#010514" />
+    </radialGradient>
+    <linearGradient id="flagSaffron" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FF9933" />
+      <stop offset="100%" stop-color="#F4811F" />
+    </linearGradient>
+    <linearGradient id="flagGreen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#138808" />
+      <stop offset="100%" stop-color="#0E6306" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Dark Cosmic background -->
+  <rect width="512" height="512" rx="112" fill="url(#bgGrad)" />
+
+  <!-- Tri-color aesthetic accent ring -->
+  <circle cx="256" cy="256" r="230" fill="none" stroke="url(#flagSaffron)" stroke-width="6" opacity="0.6" />
+  <circle cx="256" cy="256" r="222" fill="none" stroke="#FFFFFF" stroke-width="4" opacity="0.4" />
+  <circle cx="256" cy="256" r="214" fill="none" stroke="url(#flagGreen)" stroke-width="6" opacity="0.6" />
+
+  <!-- The central sacred wheel badge -->
+  <circle cx="256" cy="256" r="140" fill="#FFFFFF" filter="url(#glow)" />
+
+  <!-- Ashoka Chakra Details -->
+  <!-- Outer Ring -->
+  <circle cx="256" cy="256" r="110" fill="none" stroke="#000080" stroke-width="10" />
+  
+  <!-- Inner hubs -->
+  <circle cx="256" cy="256" r="25" fill="#000080" />
+  <circle cx="256" cy="256" r="10" fill="#FFFFFF" />
+
+  <!-- 24 Spokes of Ashoka Chakra -->
+  <g stroke="#000080" stroke-width="3">
+    <!-- Generating representative spokes rotated dynamically around the center (256, 256) -->
+    <!-- We will write lines at every 15 degrees -->
+    <line x1="256" y1="146" x2="256" y2="256" />
+    <line x1="256" y1="366" x2="256" y2="256" />
+    <line x1="146" y1="256" x2="256" y2="256" />
+    <line x1="366" y1="256" x2="256" y2="256" />
+    
+    <!-- 45 Degree spokes -->
+    <line x1="178" y1="178" x2="256" y2="256" />
+    <line x1="334" y1="334" x2="256" y2="256" />
+    <line x1="334" y1="178" x2="256" y2="256" />
+    <line x1="178" y1="334" x2="256" y2="256" />
+
+    <!-- 15, 30, 60, 75, etc Degree spokes -->
+    <line x1="227" y1="149" x2="256" y2="256" />
+    <line x1="285" y1="363" x2="256" y2="256" />
+    <line x1="201" y1="159" x2="256" y2="256" />
+    <line x1="311" y1="353" x2="256" y2="256" />
+
+    <line x1="159" y1="201" x2="256" y2="256" />
+    <line x1="353" y1="311" x2="256" y2="256" />
+    <line x1="149" y1="227" x2="256" y2="256" />
+    <line x1="363" y1="285" x2="256" y2="256" />
+
+    <line x1="149" y1="285" x2="256" y2="256" />
+    <line x1="363" y1="227" x2="256" y2="256" />
+    <line x1="159" y1="311" x2="256" y2="256" />
+    <line x1="353" y1="201" x2="256" y2="256" />
+
+    <line x1="201" y1="353" x2="256" y2="256" />
+    <line x1="311" y1="159" x2="256" y2="256" />
+    <line x1="227" y1="363" x2="256" y2="256" />
+    <line x1="285" y1="149" x2="256" y2="256" />
+  </g>
+
+  <!-- Tiny visual dots on the outer periphery of the hub -->
+  <!-- 24 small circles representing the decorative elements -->
+  <g fill="#000080" opacity="0.8">
+    <circle cx="256" cy="151" r="3" />
+    <circle cx="282" cy="158" r="3" />
+    <circle cx="308" cy="170" r="3" />
+    <circle cx="330" cy="189" r="3" />
+    <circle cx="348" cy="211" r="3" />
+    <circle cx="357" cy="237" r="3" />
+    <circle cx="361" cy="256" r="3" />
+    <circle cx="357" cy="275" r="3" />
+    <circle cx="348" cy="301" r="3" />
+    <circle cx="330" cy="323" r="3" />
+    <circle cx="308" cy="342" r="3" />
+    <circle cx="282" cy="354" r="3" />
+    <circle cx="256" cy="361" r="3" />
+    <circle cx="230" cy="354" r="3" />
+    <circle cx="204" cy="342" r="3" />
+    <circle cx="182" cy="323" r="3" />
+    <circle cx="164" cy="301" r="3" />
+    <circle cx="155" cy="275" r="3" />
+    <circle cx="151" cy="256" r="3" />
+    <circle cx="155" cy="237" r="3" />
+    <circle cx="164" cy="211" r="3" />
+    <circle cx="182" cy="189" r="3" />
+    <circle cx="204" cy="170" r="3" />
+    <circle cx="230" cy="158" r="3" />
+  </g>
+</svg>
